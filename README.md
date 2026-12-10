@@ -8,4 +8,3 @@ I'm a B.Tech CSE (AI & ML) student at Polaris School of Technology, Bengaluru. I
 - **Tech:** Python, JavaScript, TypeScript, React, Node.js, MongoDB, FastAPI, Scikit-learn
 - **Looking for:** internships in AI/ML and full-stack development
 
-[Portfolio](https://my-portfolio-lake-sigma-99.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/archie-tyagi-873364343/) | [Email](mailto:archietyagi100@gmail.com)
