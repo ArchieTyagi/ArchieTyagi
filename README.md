@@ -1,10 +1,9 @@
 # Hello. I'm Archi Tyagi.
 
-I'm a B.Tech CSE (AI & ML) student at Polaris School of Technology, Bengaluru. I build full-stack web apps, I'm working towards AI/ML engineering, and I learn most by contributing to open source.
+I'm a B.Tech CSE (AI & ML) student at Polaris School of Technology, Bengaluru. I build and test Python and TypeScript software, mostly backend and AI apps, and I learn most by contributing to open source.
 
-- **Open source:** Wikimedia (WikiEduDashboard), sktime and pytorch-forecasting (ESoC 2026), Headlamp, PyPSA-Earth, pgmpy
-- **Programs:** GirlScript Summer of Code 2026, NASA Space Apps Challenge 2026
-- **Team work:** backend team of AI Interview Studio, with California State University, Fullerton (USA)
-- **Tech:** Python, JavaScript, TypeScript, React, Node.js, MongoDB, FastAPI, Scikit-learn
-- **Looking for:** internships in AI/ML and full-stack development
+- **Now:** Winter Intern at FOSSEE Osdag, IIT Bombay, working on OsdagBridge (steel bridge design and reports)
+- **Team work:** backend, testing and releases for AI Interview Studio, a real-time voice AI interviewer built with California State University, Fullerton (USA)
+- **Open source:**  merged PRs in Wikimedia (WikiEduDashboard), merged PR in pgmpy, GSSoC 2026 contributor
+- **Tech:** Python, Go, TypeScript, JavaScript, Node.js, React, FastAPI, MongoDB, pytest, GitHub Actions
 
